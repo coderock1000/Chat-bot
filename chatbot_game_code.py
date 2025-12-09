@@ -46,13 +46,16 @@ if choice1 == "enter":
                                         if choice11 == "crown":
                                             print("\nYou become the ruler of the Shadow Forest. ✨")
                                             print("🏆 **ENDING: THE FOREST KING/QUEEN**")
+                                            final_ending = "king"
                                         else:
                                             print("\nYou walk away quietly, leaving the treasure.")
                                             print("🏆 **ENDING: THE HUMBLE TRAVELER**")
+                                            final_ending = "other"
 
                                     else:
                                         print("\nYou rest and wake up safe.")
                                         print("🏆 **ENDING: PEACEFUL SURVIVOR**")
+                                        final_ending = "other"
 
                                 else:
                                     print("\nYou walk and reach a river.")
@@ -61,17 +64,21 @@ if choice1 == "enter":
                                     if choice10b == "raft":
                                         print("\nYou cross safely and escape the forest.")
                                         print("🏆 **ENDING: THE BUILDER**")
+                                        final_ending = "other"
                                     else:
                                         print("\nThe current pulls you under…")
                                         print("💀 **ENDING: BAD CHOICE**")
+                                        final_ending = "other"
 
                             else:
                                 print("\nYou run but fall into a pit.")
                                 print("💀 **ENDING: TRAP IN THE DARK**")
+                                final_ending = "other"
 
                         else:
                             print("\nYou avoid the cave and find the forest exit.")
                             print("🏆 **ENDING: SAFE TRAVELER**")
+                            final_ending = "other"
 
                     else:
                         print("\nYou throw the stone. It breaks… the forest turns dark.")
@@ -80,9 +87,11 @@ if choice1 == "enter":
                         if choice7b == "forward":
                             print("\nYou trip and wolves surround you.")
                             print("💀 **ENDING: LOST IN SHADOWS**")
+                            final_ending = "other"
                         else:
                             print("\nYou escape barely.")
                             print("🏆 **ENDING: LUCKY ESCAPE**")
+                            final_ending = "other"
 
                 else:
                     print("\nYou leave the cottage. A storm starts.")
@@ -91,9 +100,11 @@ if choice1 == "enter":
                     if choice6b == "tree":
                         print("\nLightning strikes the tree.")
                         print("💀 **ENDING: BAD HIDING SPOT**")
+                        final_ending = "other"
                     else:
                         print("\nYou run and reach safety.")
                         print("🏆 **ENDING: FAST THINKER**")
+                        final_ending = "other"
 
             else:
                 print("\nYou ignore it and keep walking.")
@@ -102,9 +113,11 @@ if choice1 == "enter":
                 if choice5b == "river":
                     print("\nThe river leads to a safe village.")
                     print("🏆 **ENDING: THE WANDERER**")
+                    final_ending = "other"
                 else:
                     print("\nFrom the hill you see the exit.")
                     print("🏆 **ENDING: THE SCOUT**")
+                    final_ending = "other"
 
         else:
             print("\nYou return to the fork and choose the dark path instead.")
@@ -117,13 +130,16 @@ if choice1 == "enter":
                 if choice5c == "fight":
                     print("\nYou defeat it! You're brave.")
                     print("🏆 **ENDING: SHADOW SLAYER**")
+                    final_ending = "other"
                 else:
                     print("\nIt catches you.")
                     print("💀 **ENDING: SHADOW HUNTED**")
+                    final_ending = "other"
 
             else:
                 print("\nYou walk back and escape the forest.")
                 print("🏆 **ENDING: SAFE RETURN**")
+                final_ending = "other"
 
     else:
         print("\nThe dark path swallows you in silence.")
@@ -132,10 +148,86 @@ if choice1 == "enter":
         if choice3c == "torch":
             print("\nThe torch scares away creatures and you escape.")
             print("🏆 **ENDING: SMART SURVIVOR**")
+            final_ending = "other"
         else:
             print("\nYou fall into a hidden pit.")
             print("💀 **ENDING: DARKNESS FALLS**")
+            final_ending = "other"
 
 else:
     print("\nYou run away safely… but your adventure never begins.")
     print("🏆 **ENDING: THE COWARD**")
+    final_ending = "other"
+
+
+
+# ------------------------------------------------
+# 🔥 SECRET EXTENSION (only if player became king)
+# ------------------------------------------------
+
+if final_ending == "king":
+    print("\n\n✨ A NEW CHAPTER UNLOCKS... ✨")
+    print("Because you became the Forest King/Queen, your story continues.\n")
+
+    after_story = input("Do you want to CONTINUE your journey? (yes/no) ").lower()
+
+    if after_story == "yes":
+        print("\n🌲 You wake up inside your forest throne room.")
+        print("A messenger runs in, shaking...")
+        choiceA = input("He warns of danger. INVESTIGATE or IGNORE? ").lower()
+
+        if choiceA == "investigate":
+            print("\nYou ride out with your guards...")
+            choiceB = input("You see glowing footprints. FOLLOW or WAIT? ").lower()
+
+            if choiceB == "follow":
+                print("\nThey lead to a glowing ancient tree.")
+                choiceC = input("Touch TREE or OBSERVE? ").lower()
+
+                if choiceC == "tree":
+                    print("\nThe tree fills you with magic!")
+                    choiceD = input("Use MAGIC for GOOD or POWER? ").lower()
+
+                    if choiceD == "good":
+                        print("\nYou heal the entire forest.")
+                        print("🏆 **SECRET ENDING: THE FOREST GOD/GODDESS**")
+                    else:
+                        print("\nYou become a shadow monarch.")
+                        print("💀 **SECRET ENDING: THE CURSED RULER**")
+
+                else:
+                    print("\nA hidden elf appears.")
+                    choiceD = input("PEACE or DEMAND loyalty? ").lower()
+
+                    if choiceD == "peace":
+                        print("\nThe elves join your kingdom.")
+                        print("🏆 **SECRET ENDING: ALLIANCE OF LIGHT**")
+                    else:
+                        print("\nThey curse your land.")
+                        print("💀 **SECRET ENDING: ELVEN CURSE**")
+
+            else:
+                print("\nA giant shadow beast emerges!")
+                choiceC = input("FIGHT or NEGOTIATE? ").lower()
+
+                if choiceC == "fight":
+                    print("\nYou slay the beast!")
+                    print("🏆 **SECRET ENDING: BEASTSLAYER KING/QUEEN**")
+                else:
+                    print("\nThe beast respects you.")
+                    print("🏆 **SECRET ENDING: WISE RULER**")
+
+        else:
+            print("\nYou relax in the throne room.")
+            choiceB = input("A servant brings FOOD. EAT or REFUSE? ").lower()
+
+            if choiceB == "eat":
+                print("\nIt was poisoned! A rival kills you.")
+                print("💀 **SECRET ENDING: BETRAYAL IN THE CASTLE**")
+            else:
+                print("\nYou avoid the poison and catch the traitor.")
+                print("🏆 **SECRET ENDING: THE UNCROWDED VICTOR**")
+
+    else:
+        print("\nYou retire peacefully.")
+        print("🏆 **ENDING: NEW LIFE BEGINS**")
