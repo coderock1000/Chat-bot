@@ -243,3 +243,26 @@ if final_ending == "king":
     else:
         print("\nYou retire peacefully.")
         print(green("🏆 ENDING: NEW LIFE BEGINS"))
+
+
+
+# ------------------------------------------------
+# 🔮 **TWO NEW SECRET ENDINGS**
+# ------------------------------------------------
+
+secret = input(yellow("\n(Whisper something to the forest… or press Enter): ")).lower()
+
+# SECRET ENDING 1 → PRAY
+if secret == "pray":
+    print(magenta("\nThe forest freezes... Time stops."))
+    print(magenta("A colossal shadow figure rises and kneels before you."))
+    print(bold(magenta("\n🏆 SECRET ENDING: THE SHADOW GOD")))
+    exit()
+
+# SECRET ENDING 2 → WAKE UP
+if secret == "wake up":
+    print(cyan("\nYour eyes snap open..."))
+    print(cyan("You're back at the forest entrance again."))
+    print(cyan("No matter what you do… the loop continues."))
+    print(bold(cyan("\n🏆 SECRET ENDING: TIME LOOP PRISONER")))
+    exit()
