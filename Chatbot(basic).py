@@ -74,6 +74,38 @@ elif question == "darjiling":
     print("Darjeeling is known for its scenic tea gardens, stunning views of the Himalayas, and the historic Darjeeling Himalayan Railway.")
 elif question == "hawaii":
     print("Hawaii is known for its beautiful beaches, volcanic landscapes, and rich Polynesian culture.")
+elif question == "Istanbul":
+    print("Istanbul is a city which is located in both Europe and Asia, known for its incredible history, vast culture, and beautiful architecture.")
+elif question == "Texas":
+    print("Texas is known for its Texas BBQ, vast landscapes, and vast road trips.")
+elif question == "California":
+    print("California is known for its beautiful beaches, vibrant culture, and iconic landmarks like the Golden Gate Bridge and Hollywood.")
+elif question == "Islamabad":
+    print("Islamabad is the capital city of Pakistan, known for its modern architecture, scenic beauty, and vibrant culture.")
+elif question == "Banglore":
+    print("Bangalore is known as the Silicon Valley of India, famous for its tech industry, pleasant climate, and vibrant culture.")
+elif question == "Darjiling":
+    print("Darjeeling is known for its scenic tea gardens, stunning views of the Himalayas, and the historic Darjeeling Himalayan Railway.")
+elif question == "Kolkata":
+    print("Kolkata is known for its rich history, vibrant culture, and iconic landmarks like the Victoria Memorial and Howrah Bridge.")
+elif question == "Manali":
+    print("Manali is known for its stunning mountain views, adventure sports, and vibrant culture.")
+elif question == "Goa":
+    print("Goa is known for its beautiful beaches, vibrant nightlife, and rich Portuguese heritage.")
+elif question == "Amaravati":
+    print("Amaravati is known for its rich history, vibrant culture, and iconic landmarks like the Amaravati Stupa and Amaravati Museum.")
+elif question == "Chennai":
+    print("Chennai is known for its rich cultural heritage, vibrant arts scene, and iconic landmarks like Marina Beach and Kapaleeshwarar Temple.") 
+elif question == "Seoul":
+    print("Seoul is the capital of South Korea and is known for its blend of modern architecture, vibrant culture, and rich history.")
+elif question == "Pyongyang":
+    print("Pyongyang is the capital of North Korea and is known for its unique political system, rich history, and vibrant culture.")
+elif question == "Moscow":
+    print("Moscow is the capital of Russia and is known for its rich history, vibrant culture, and iconic landmarks like the Red Square and Kremlin.")
+elif question == "Brussels":
+    print("Brussels is the capital of Belgium and is known for its rich history, vibrant culture, and iconic landmarks like the Grand Place and Atomium.")
+elif question == "rio de janeiro":
+    print("Rio de Janeiro is known for its stunning beaches, vibrant culture, and iconic landmarks like Christ the Redeemer and Sugarloaf Mountain.")
 else:
     print("I'm sorry, I don't have information on that city right now. or please check the spelling.")
 
